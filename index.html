@@ -203,6 +203,13 @@ h1,h2,h3{font-family:"Unbounded",sans-serif;margin:0}
 .btn.solid:hover{box-shadow:0 22px 56px rgba(244,155,232,.5),inset 0 1px 0 #fff}
 .btn.ghost{color:#fff;border:1px solid var(--line2);background:rgba(255,255,255,.05);backdrop-filter:blur(12px)}
 .btn.ghost:hover{background:rgba(255,255,255,.12);border-color:rgba(110,231,255,.6)}
+.btn.resume{color:#0a1403;border:1px solid rgba(255,255,255,.75);text-align:center;line-height:1.35;
+  background:linear-gradient(100deg,#f4ffd8,var(--lime) 38%,var(--cyan) 78%,var(--violet));
+  box-shadow:0 18px 46px rgba(183,242,109,.42),0 0 0 1px rgba(183,242,109,.25),inset 0 1px 0 #fff;
+  animation:resumePulse 2.8s ease-in-out infinite}
+.btn.resume:hover{box-shadow:0 22px 58px rgba(110,231,255,.55),0 0 34px rgba(183,242,109,.5),inset 0 1px 0 #fff}
+@keyframes resumePulse{0%,100%{box-shadow:0 18px 46px rgba(183,242,109,.38),inset 0 1px 0 #fff}
+  50%{box-shadow:0 20px 58px rgba(183,242,109,.62),0 0 30px rgba(110,231,255,.35),inset 0 1px 0 #fff}}
 .mern-row{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:36px;max-width:560px}
 .mern-tile{position:relative;overflow:hidden;border-radius:20px;padding:18px 6px 14px;text-align:center;
   background:linear-gradient(165deg,rgba(255,255,255,.12),rgba(255,255,255,.03) 55%,rgba(167,139,250,.10));
@@ -608,7 +615,8 @@ a.row{text-decoration:none;color:var(--ink)}
   <div class="fallback">
     <h1>Muhammad Danyal</h1>
     <p>MERN Stack Web Developer · 5th semester BS Computer Science, City University of Science and Information Technology, Peshawar.</p>
-    <p><a href="https://github.com/MuhammadDanyal12">github.com/MuhammadDanyal12</a> ·
+    <p><a href="Muhammad_Danyal_Resume.pdf" download>Download Resume (ATS PDF)</a> ·
+       <a href="https://github.com/MuhammadDanyal12">github.com/MuhammadDanyal12</a> ·
        <a href="mailto:muhammaddanyal16931@gmail.com">muhammaddanyal16931@gmail.com</a></p>
   </div>
 </div>
@@ -759,6 +767,7 @@ a.row{text-decoration:none;color:var(--ink)}
             " — MongoDB, Express, React and Node.js. Clean interfaces on the front, solid systems behind them. Currently in my ",
             h("b", null, "5th semester of BS Computer Science"), " at CUSIT, Peshawar."),
           h("div", { className: "cta-row" },
+            h("a", { className: "btn resume", href: "Muhammad_Danyal_Resume.pdf", download: "Muhammad_Danyal_Resume.pdf" }, "↓ Download Resume (ATS PDF)"),
             h("a", { className: "btn solid", href: GITHUB, target: "_blank", rel: "noreferrer" }, "GitHub ↗"),
             h("a", { className: "btn ghost", href: "mailto:" + EMAIL }, "Email Me")),
           h("div", { className: "mern-row", "aria-label": "MERN stack: MongoDB, Express, React, Node.js" },
@@ -875,6 +884,7 @@ a.row{text-decoration:none;color:var(--ink)}
       h("p", { className: "sec-sub" }, "Have a project in mind, or just want to talk web development? My inbox is open."),
       h("a", { className: "email-line", href: "mailto:" + EMAIL }, EMAIL),
       h("div", { className: "cta-row" },
+        h("a", { className: "btn resume", href: "Muhammad_Danyal_Resume.pdf", download: "Muhammad_Danyal_Resume.pdf" }, "↓ Download Resume (ATS PDF)"),
         h("a", { className: "btn solid", href: "mailto:" + EMAIL }, "Send Email ↗"),
         h("button", { className: "btn ghost", type: "button", onClick: copyEmail }, copied ? "Copied ✓" : "Copy Email"),
         h("a", { className: "btn ghost", href: GITHUB, target: "_blank", rel: "noreferrer" }, "GitHub ↗")),
