@@ -456,6 +456,7 @@ a.row{text-decoration:none}
   var PROJECTS = [
     { title: "DegreePath", desc: "A MERN course-prerequisite graph and semester planner that maps how subjects connect and helps students plan each term.", tags: ["MongoDB", "Express", "React", "Node.js"], href: "https://github.com/MuhammadDanyal12/degree-path-mern" },
     { title: "ClientFlow", desc: "A MERN freelancer CRM and invoice studio — clients, a drag-and-drop Kanban project pipeline, tasks, time tracking, PDF invoices and an earnings dashboard.", tags: ["MongoDB", "Express", "React", "TypeScript", "Node.js"], href: "https://github.com/MuhammadDanyal12/clientflow-mern" },
+    { title: "SkillSwap Campus", desc: "A MERN peer tutoring and mentorship platform — tutor discovery, session booking, real-time chat, reviews and a campus leaderboard.", tags: ["MongoDB", "Express", "React", "TypeScript", "Socket.io"], href: "https://github.com/MuhammadDanyal12/skillswap-campus" },
     { title: "Online Voting System", desc: "A web-based voting system for casting and counting votes online.", tags: ["Web App", "GitHub"], href: "https://github.com/MuhammadDanyal12/onlline-voting-system" },
     { title: "Peshawar Tasty Food", desc: "A food web experience celebrating the flavours of Peshawar.", tags: ["Web App", "GitHub"], href: "https://github.com/MuhammadDanyal12/Peshawer-Tasty-Food" },
     { title: "Danyal CV", desc: "A digital CV presenting skills, education and experience on the web.", tags: ["Web", "GitHub"], href: "https://github.com/MuhammadDanyal12/Danyal-cv" }
@@ -618,7 +619,7 @@ a.row{text-decoration:none}
         "From a ", h("b", null, "course-planning platform"), " to an ", h("b", null, "online voting system"),
         ", I care about software that is fast, clear, and genuinely useful — designed with a graphic designer's eye and engineered to last."),
       h("div", { className: "stats" },
-        [["13", "Core Technologies"], ["05", "Services Offered"], ["04", "Featured Projects"]].map(function (s) {
+        [["13", "Core Technologies"], ["05", "Services Offered"], ["06", "Featured Projects"]].map(function (s) {
           return h("div", { className: "stat", key: s[1] }, h(Counter, { value: s[0] }), h("span", null, s[1]));
         })));
   }
